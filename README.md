@@ -19,17 +19,41 @@ O **KeyPasso** é uma aplicação desktop de gestão e autenticação de seguran
 O projeto é estruturado seguindo o padrão Model-View-Controller, promovendo a separação clara de responsabilidades entre a interface visual, a lógica de negócio e a persistência de dados:
 
 ```text
-KeyPasso/
+keepasso/
+├── docs/
+│   ├── diagrams/
+│   ├── presentations/
+│   ├── ui-ux/
+│   │   ├── mockups/
+│   │   ├── prototypes/
+│   │   └── wireframes/
+│   └── uml/
+├── resources/
+│   ├── icons/
+│   └── images/
+├── SQL/
+│   └── keypasso.sql
 ├── src/
 │   ├── controller/
-│   │   └── AuthController.java     # Regras de negócio, envio de e-mails e mediação UI/BD
+│   │   └── AuthController.java
+│   ├── img/
+│   │   └── img.jpg
+│   ├── model/
+│   │   └── Usuario.java
 │   ├── util/
-│   │   └── Conexao.java            # Gerenciamento da conexão JDBC (MySQL Driver)
+│   │   ├── Conexao.java
+│   │   ├── EmailUtils.java
+│   │   └── SecurityUtils.java
 │   └── view/
-│       ├── TelaLogin.java          # Interface gráfica de autenticação de usuários
-│       ├── TelaCadastro.java       # Interface gráfica de criação de conta
-│       ├── TelaEsqueceuSenha.java  # Interface para recuperação de acesso
-│       └── TelaPrincipal.java      # Dashboard do sistema pós-autenticação
+│       ├── TelaCadastro.java
+│       ├── TelaEsqueceuSenha.java
+│       ├── TelaLogin.java
+│       ├── TelaPrincipal.java
+│       └── TelaRedefinirSenha.java
+├── support/
+│   ├── documents/
+│   └── videos/
+├── LICENSE
 └── README.md
 ```
 🗄️ Estrutura do Banco de Dados
@@ -55,8 +79,8 @@ SELECT * FROM keypasso.usuarios;
 ⚙️ Configuração e Instalação
 1. Clonar o Repositório
 ````
-git clone [https://github.com/seu-usuario/keypasso.git](https://github.com/seu-usuario/keypasso.git)
-cd keypasso
+git clone https://github.com/Key-Passo/sistema-login.git
+cd sistema-login
 ````
 2. Configurar a Conexão com o Banco de Dados
 Abra o arquivo src/util/Conexao.java no seu ambiente (Eclipse) e ajuste as credenciais de acesso do seu MySQL:
