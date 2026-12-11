@@ -1,1 +1,36 @@
-
+keepasso/
+├── docs/
+│   ├── diagrams/
+│   ├── presentations/
+│   ├── ui-ux/
+│   │   ├── mockups/
+│   │   ├── prototypes/
+│   │   └── wireframes/
+│   └── uml/
+├── resources/
+│   ├── icons/
+│   └── images/
+├── SQL/
+│   └── keypasso.sql
+├── src/
+│   ├── controller/
+│   │   └── AuthController.java
+│   ├── img/
+│   │   └── img.jpg
+│   ├── model/
+│   │   └── Usuario.java
+│   ├── util/
+│   │   ├── Conexao.java
+│   │   ├── EmailUtils.java
+│   │   └── SecurityUtils.java
+│   └── view/
+│       ├── TelaCadastro.java
+│       ├── TelaEsqueceuSenha.java
+│       ├── TelaLogin.java
+│       ├── TelaPrincipal.java
+│       └── TelaRedefinirSenha.java
+├── support/
+│   ├── documents/
+│   └── videos/
+├── LICENSE
+└── README.md
